@@ -3,6 +3,7 @@ numpy
 pandas
 
 # FACE RECOGNITION
+face_recognition
 scikit-learn
 dlib-bin
 
