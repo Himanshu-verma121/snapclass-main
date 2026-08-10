@@ -1,3 +1,6 @@
+
+streamlit
+
 # Utility libraries
 numpy
 pandas
@@ -17,4 +20,7 @@ bcrypt
 segno # qr code
 pillow # image processing
 
-streamlit
+
+librosa   # voice embedding
+resemblyzer # voice editing 
+
