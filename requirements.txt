@@ -1,9 +1,10 @@
 
 streamlit
 
-# Utility libraries
-numpy
-pandas
+# DATA BASE
+supabase
+bcrypt
+
 
 # FACE RECOGNITION
 face_recognition
@@ -13,9 +14,6 @@ dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
-# DATA BASE
-supabase
-bcrypt
 
 segno # qr code
 pillow # image processing
@@ -24,3 +22,6 @@ pillow # image processing
 librosa   # voice embedding
 resemblyzer # voice editing 
 
+# Utility libraries
+numpy
+pandas
