@@ -14,10 +14,8 @@ dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
-
 segno # qr code
 pillow # image processing
-
 
 librosa   # voice embedding
 resemblyzer # voice editing 
