@@ -1,25 +1,24 @@
-
 streamlit
-
-# DATA BASE
-supabase == 2.15.3
+ 
+# DATABASE
+supabase==2.15.3
 bcrypt
-
-
+ 
 # FACE RECOGNITION
 face_recognition
 scikit-learn
-dlib-bin
-
 git+https://github.com/ageitgey/face_recognition_models
-setuptools<70.0.0
-
-segno # qr code
-pillow # image processing
-
-librosa   # voice embedding
-resemblyzer # voice editing 
-
-# Utility libraries
+setuptools>=77.0.3,<82.0
+ 
+segno
+pillow
+ 
+# VOICE
+torch --index-url https://download.pytorch.org/whl/cpu
+resemblyzer
+librosa
+ 
+# Utility
 numpy
 pandas
+ 
