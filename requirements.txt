@@ -5,19 +5,22 @@ supabase==2.15.3
 bcrypt
 
 # FACE RECOGNITION
-face_recognition
+dlib-bin==20.0.1
+face_recognition_models
 scikit-learn
-git+https://github.com/ageitgey/face_recognition_models
-setuptools>=77.0.3,<82.0
 
+# QR / IMAGE
 segno
 pillow
 
-# VOICE
+# VOICE ATTENDANCE
 torch
 resemblyzer
 librosa
 
-# Utility
+# UTILITY
 numpy
 pandas
+
+# BUILD TOOLS
+setuptools>=77.0.3,<82.0
