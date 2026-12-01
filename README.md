@@ -2,9 +2,10 @@
 
 SnapClass is an AI-assisted classroom attendance application for teachers and students. It supports subject management, student enrollment, face-based attendance, voice-based attendance, and attendance records.
 
-## Live Website
+## Live Demos
 
-[Visit SnapClass](https://sc-landing-page-seven-lilac.vercel.app/)
+- **Attendance Application:** [Open SnapClass](https://snapclass-main-sc-hv.streamlit.app/)
+- **Product Landing Page:** [Visit SnapClass Website](https://sc-landing-page-seven-lilac.vercel.app/)
 
 ## Repository
 
