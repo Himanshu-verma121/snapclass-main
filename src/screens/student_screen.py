@@ -4,7 +4,6 @@ from src.ui.base_layout import style_background_dashboard, style_base_layout
 
 from src.components.header import  header_dashboard
 from src.components.footer import footer_dashboard
-
 from PIL import Image
 import numpy as np
 
@@ -16,6 +15,7 @@ import time
 
 from src.components.dialog_enroll import enroll_dialog
 from src.components.subject_card import subject_card
+
 
 
 def student_dashboard():
@@ -70,9 +70,15 @@ def student_dashboard():
         stats = stats_map.get(sid,{"total":0, "attended":0})
 
         def unenroll_button():
-            if st.button("Unenroll form this course", type='tertiary', width='stretch', icon=':material/delete_forever:'):
+            if st.button(
+                "Unenroll from this course",
+                key=f"unenroll_{student_id}_{sid}",
+                type='tertiary',
+                width='stretch',
+                icon=':material/delete_forever:'
+            ):
                 unenroll_student_to_subject(student_id, sid)
-                st.toast(f"Unenrolled from{sub['name']} successfully")
+                st.toast(f"Unenrolled from {sub['name']} successfully")
                 st.rerun()
         
         with cols[i % 2]:
@@ -149,7 +155,7 @@ def student_screen():
             with st.container(border=True):
                 st.header("Register your Profile", text_alignment="center")
                 new_name = st.text_input("Enter your name", placeholder="E.g. John Doe")            
-
+    
                 st.subheader("Optional: Voice Enrollment")
                 st.info("Enroll your voice for attendance verification. This step is optional but recommended for enhanced security.")
 
@@ -191,6 +197,5 @@ def student_screen():
                     st.warning('Please enter your name!')
 
     footer_dashboard()
-    
     
     
