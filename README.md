@@ -34,11 +34,6 @@ SnapClass is an AI-assisted classroom attendance application for teachers and st
 - Face embeddings are cached and the classifier is trained using enrolled student records.
 - Voice embeddings are generated with Resemblyzer for speaker-based attendance.
 
-## Screenshots
-
-To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
-
-<!-- Drag and drop SnapClass screenshots below this line. -->
 
 ## Architecture
 
@@ -107,8 +102,21 @@ The face and voice dependencies may require additional system packages or model 
 - Matching thresholds and recognition accuracy should be evaluated under representative classroom conditions.
 - Keep Supabase credentials private. Do not commit secret keys to the repository.
 
-## Known Limitations
+## Screenshots
 
-- The reviewed voice speaker-identification implementation contains a return inside the candidate loop, which may prevent checking every enrolled candidate.
-- Face matching uses a fixed distance threshold and a special single-student path. These behaviors should be evaluated with tests and real-world data.
-- Recognition accuracy should not be assumed without systematic evaluation.
+<img width="1906" height="982" alt="Screenshot 2026-08-12 170944" src="https://github.com/user-attachments/assets/1d0fe0eb-da89-41dc-ba46-83bfa198ca24" />
+<img width="1133" height="673" alt="bio-metric-stud" src="https://github.com/user-attachments/assets/6773040b-b729-4d4f-b782-b6b28f9a51c9" />
+<img width="1899" height="989" alt="Screenshot 2026-08-12 171045" src="https://github.com/user-attachments/assets/91e8ca71-a672-4b62-b3a4-39fefe28e893" />
+<img width="1527" height="919" alt="Screenshot 2026-08-12 171244" src="https://github.com/user-attachments/assets/e165d47c-04f7-4f08-a0b4-7bcc4fe6f39f" />
+<img width="1224" height="876" alt="Screenshot 2026-08-12 171309" src="https://github.com/user-attachments/assets/842dba64-4e63-4515-bfa0-a1e108ded8cf" />
+<img width="1562" height="876" alt="Screenshot 2026-08-12 171428" src="https://github.com/user-attachments/assets/b4418ebb-f9ab-4cd5-a8e5-0a2522341fd2" />
+<img width="1435" height="838" alt="Screenshot 2026-08-12 171410" src="https://github.com/user-attachments/assets/3abad790-af7d-49f4-bb65-6a2482c208d9" />
+<img width="1595" height="823" alt="Screenshot 2026-08-12 171519" src="https://github.com/user-attachments/assets/6ff0bcb2-e558-458d-910f-b027afc16d51" />
+<img width="1567" height="903" alt="Screenshot 2026-08-12 171619" src="https://github.com/user-attachments/assets/2e09743b-7f7b-45dc-822d-61715aba91aa" />
+<img width="1627" height="909" alt="Screenshot 2026-08-12 171644" src="https://github.com/user-attachments/assets/efc3a5cc-4b5c-4c13-980b-d25de192d690" />
+<img width="1378" height="890" alt="Screenshot 2026-08-12 172735" src="https://github.com/user-attachments/assets/7e0d0eed-edc3-4486-b6e6-225ee28ac9d4" />
+<img width="1459" height="901" alt="Screenshot 2026-08-12 172831" src="https://github.com/user-attachments/assets/1a6c4430-af5c-4302-b504-7cc410a42e25" />
+<img width="1374" height="770" alt="Screenshot 2026-08-12 172931" src="https://github.com/user-attachments/assets/f4aeeff9-59af-441c-84ff-ea31e6d6513f" />
+<img width="1482" height="786" alt="Screenshot 2026-08-12 172948" src="https://github.com/user-attachments/assets/7dc2e3c0-644b-4d54-8994-61615a56bfb9" />
+<img width="1554" height="780" alt="Screenshot 2026-08-12 173001" src="https://github.com/user-attachments/assets/67ea5362-ec98-444a-ba9b-d76c66898abf" />
+<img width="1471" height="900" alt="Screenshot 2026-08-12 173038" src="https://github.com/user-attachments/assets/74fb53de-6df5-455b-ab5d-1bbe032a560d" />
