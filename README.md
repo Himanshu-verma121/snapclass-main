@@ -34,75 +34,20 @@ SnapClass is an AI-assisted classroom attendance application for teachers and st
 - Face embeddings are cached and the classifier is trained using enrolled student records.
 - Voice embeddings are generated with Resemblyzer for speaker-based attendance.
 
-## Screenshots
+## Demo & Screenshots
 
-### Role selection
+The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
 
-![Role selection](docs/images/snapclass-role-selection.png)
+| Screen | Screenshot file |
+|---|---|
+| Role Selection | `docs/images/role-selection.png` |
+| Teacher Dashboard | `docs/images/teacher-dashboard.png` |
+| Student Dashboard | `docs/images/student-dashboard.png` |
+| Face Attendance | `docs/images/face-attendance.png` |
+| Voice Attendance | `docs/images/voice-attendance.png` |
+| Attendance Reports | `docs/images/attendance-reports.png` |
 
-### Face login
-
-![Face login](docs/images/snapclass-face-login.png)
-
-### Student subjects
-
-![Student subjects](docs/images/snapclass-student-subjects.png)
-
-### Subject enrollment
-
-![Subject enrollment](docs/images/snapclass-enroll-subject.png)
-
-### Password login
-
-![Password login](docs/images/snapclass-password-login.png)
-
-### Teacher registration
-
-![Teacher registration](docs/images/snapclass-teacher-registration.png)
-
-### Attendance home
-
-![Attendance home](docs/images/snapclass-home-attendance.png)
-
-### Photo enrollment
-
-![Photo enrollment](docs/images/snapclass-photo-enrollment.png)
-
-### Photo capture
-
-![Photo capture](docs/images/snapclass-photo-capture.png)
-
-### Enrolled photos
-
-![Enrolled photos](docs/images/snapclass-added-photos.png)
-
-### Attendance reports
-
-![Attendance reports](docs/images/snapclass-attendance-reports.png)
-
-### Voice attendance
-
-![Voice attendance](docs/images/snapclass-voice-attendance.png)
-
-### Teacher subjects
-
-![Teacher subjects](docs/images/snapclass-teacher-subjects.png)
-
-### Share class link
-
-![Share class link](docs/images/snapclass-share-class-link.png)
-
-### Create subject
-
-![Create subject](docs/images/snapclass-create-subject.png)
-
-### Attendance records
-
-![Attendance records](docs/images/snapclass-attendance-records.png)
-
-### Biometric student registration
-
-![Biometric student registration](docs/images/snapclass-biometric-student-registration.png)
+> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
 
 ## Architecture
 
