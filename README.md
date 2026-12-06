@@ -34,20 +34,11 @@ SnapClass is an AI-assisted classroom attendance application for teachers and st
 - Face embeddings are cached and the classifier is trained using enrolled student records.
 - Voice embeddings are generated with Resemblyzer for speaker-based attendance.
 
-## Demo & Screenshots
+## Screenshots
 
-The live application is available above. Screenshots can be added to `docs/images/` using the filenames below.
+To add screenshots, open this README on GitHub and click the pencil (**Edit**) button. Drag and drop your screenshots directly into this section. GitHub will upload each image and insert its Markdown link automatically.
 
-| Screen | Screenshot file |
-|---|---|
-| Role Selection | `docs/images/role-selection.png` |
-| Teacher Dashboard | `docs/images/teacher-dashboard.png` |
-| Student Dashboard | `docs/images/student-dashboard.png` |
-| Face Attendance | `docs/images/face-attendance.png` |
-| Voice Attendance | `docs/images/voice-attendance.png` |
-| Attendance Reports | `docs/images/attendance-reports.png` |
-
-> **Screenshot setup:** Create the `docs/images/` folder if it does not exist, add the screenshots using these exact filenames, and then embed them here with Markdown image links. No screenshot image files are currently present in this repository's tracked image assets for this demo section.
+<!-- Drag and drop SnapClass screenshots below this line. -->
 
 ## Architecture
 
